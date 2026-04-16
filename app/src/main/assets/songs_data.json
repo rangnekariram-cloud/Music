@@ -1,0 +1,18 @@
+[
+  { "title": "Kesariya", "artist": "Arijit Singh", "fileName": "music/Kesariya.mp3", "imageName": "images/img.png" },
+  { "title": "Tum Hi Ho", "artist": "Arijit Singh", "fileName": "music/tum_hi_ho.mp3", "imageName": "images/img_1.png" },
+  { "title": "Apna Bana Le", "artist": "Arijit Singh", "fileName": "music/apna_bana_le.mp3", "imageName": "images/img_2.png" },
+  { "title": "Raataan Lambiyan", "artist": "Jubin Nautiyal", "fileName": "music/mp3.mp3", "imageName": "images/img_3.png" },
+  { "title": "Tera Ban Jaunga", "artist": "Akhil Sachdeva", "fileName": "music/song4.mp3", "imageName": "images/img_4.png" },
+  { "title": "Shayad", "artist": "Arijit Singh", "fileName": "music/shayad.mp3", "imageName": "images/img_5.png" },
+  { "title": "Dil Diyan Gallan", "artist": "Atif Aslam", "fileName": "music/dil_diya_gaalla.mp3", "imageName": "images/img_6.png" },
+  { "title": "Khairiyat", "artist": "Arijit Singh", "fileName": "music/Khairiyat.mp3", "imageName": "images/img_7.png" },
+  { "title": "Tujhe Kitna Chahne Lage", "artist": "Arijit Singh", "fileName": "music/tujhekitnachahnelage.mp3", "imageName": "images/img_8.png" },
+  { "title": "Bekhayali", "artist": "Sachet Tandon", "fileName": "music/Bekhayali.mp3", "imageName": "images/img_11.png" },
+  { "title": "Bairan", "artist": "Sachet-Parampara", "fileName": "music/Bairan.mp3", "imageName": "images/img_9.png" },
+  { "title": "Dooron Dooron", "artist": "Sachet-Parampara", "fileName": "music/Dooron.mp3", "imageName": "images/img_10.png" },
+  { "title": "Darkhaast", "artist": "Arijit Singh, Sunidhi Chauhan", "fileName": "music/darkhast.mp3", "imageName": "images/img_12.png" },
+  { "title": "Ashiq Tera", "artist": "Sohail Sen, Altamash Faridi", "fileName": "music/Ashiqtera.mp3", "imageName": "images/img_13.png" },
+  { "title": "Sitaara", "artist": "Arijit Singh", "fileName": "music/song14.mp3", "imageName": "images/img_14.png" },
+  { "title": "Gehra Hua", "artist": "Arijit Singh, Armaan Khan", "fileName": "music/song14.mp3", "imageName": "images/img_15.png" },
+]

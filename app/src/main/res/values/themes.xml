@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Theme.Music" parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <item name="colorPrimary">#7B1FA2</item>
+        <item name="colorPrimaryVariant">#4A148C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+
+        <item name="android:windowBackground">#F9F7FF</item>
+        <item name="android:textColorPrimary">#7B1FA2</item>
+
+        <item name="android:forceDarkAllowed" tools:targetApi="q">false</item>
+
+        <item name="android:statusBarColor">#F9F7FF</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+</resources>
